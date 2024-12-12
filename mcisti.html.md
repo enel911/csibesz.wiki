@@ -10,8 +10,6 @@
         <h2>A Csibész Koldusok énekese</h2>
     </header>
     <main>
-        <img src="mcisti2.jpg" alt="Mc Isti, a Csibész Koldusok énekese">
-        <p>ez itt Mc Isti 2006-ba az első rap párbaján </p>
         <section>
             <h3>Életrajz</h3>
             <p>Életrajz
