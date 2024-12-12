@@ -9,9 +9,6 @@
         <h1>Najk Zsolti</h1>
         <h2>A Csibész Koldusok gitárosa</h2>
     </header>
-    <main>
-        <img src="zsolti.jpeg" alt="Najk Zsolti, a Csibész Koldusok gitárosa">
-        <p>ez itt zsolti 2008-ba</p>
         <section>
             <h3>Életrajz</h3>
             <p>Najk Zsolti, a Csibész Koldusok tehetséges gitárosa, 1972-ben született Opályban. A zene iránti szenvedélye már gyermekkorában megmutatkozott. Kicsi korától kezdve a rádióban hallgatott rockzenék ritmusai határozták meg a mindennapjait. 12 éves korában kapta meg első gitárját, és azonnal belevetette magát a hangszer tanulmányozásába. A szomszéd srácokkal alakított zenekarokban kezdett el játszani, és hamar kiderült, hogy a zene sokkal több számára, mint csak egy hobbi. Az opályi táj szépsége és nyugalma mély benyomást tett rá, és inspiráló hatással volt zenéjére. Tinédzserként, saját kezűleg készített egy gitárt, amelynek hangzása egyedülálló volt. Ez a kezdeti kísérletezés később is meghatározta zenei pályafutását.</p>
