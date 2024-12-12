@@ -10,8 +10,6 @@
         <h2>A Csibész Koldusok basszusgitárosa</h2>
     </header>
     <main>
-        <img src="gyula.jpg" alt="Gyulus, a Csibész Koldusok basszusgitárosa">
-        <p>ez itt gyula 2003-ban</p>
         <section>
             <h3>Életrajz</h3>
             <p>Gyulus, a Csibész Koldusok dobosának története
