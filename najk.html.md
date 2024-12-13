@@ -1,8 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Najk Zsolti - Csibész Koldusok</title>
-    <link rel="stylesheet" href="styles.css">
+
 </head>
 <body>
     <header>
