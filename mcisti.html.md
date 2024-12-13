@@ -1,8 +1,6 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Mc Isti - Csibész Koldusok</title>
-    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header>
